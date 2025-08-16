@@ -1,0 +1,13 @@
+# Go build outputs
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+
+# Go dependency directory (if you are not using Go modules)
+vendor/
+
+# Environment variables file
+.env
