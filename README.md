@@ -14,7 +14,7 @@ A unified logging library for Go applications, compatible with ELK stack and des
 ## Installation
 
 ```bash
-go get github.com/your-org/pika-go
+go get github.com/Plaixy/pika-go
 ```
 
 ## Quick Start
@@ -24,7 +24,7 @@ go get github.com/your-org/pika-go
 ```go
 package main
 
-import "github.com/your-org/pika-go/logger"
+import "github.com/Plaixy/pika-go/logger"
 
 func main() {
     log := logger.GetLogger()

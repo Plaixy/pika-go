@@ -1,4 +1,4 @@
-module github.com/your-org/pika-go
+module github.com/Plaixy/pika-go
 
 go 1.20
 
